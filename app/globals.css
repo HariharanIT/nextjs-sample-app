@@ -1,3 +1,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@font-face {
+  font-family: "Icomoon";
+  src: url(/a7ff2703d85cfb859d92.ttf) format("truetype");
+}
